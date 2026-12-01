@@ -30,7 +30,6 @@ hydride-property-prediction/
 │   ├── 03_preprocessing.ipynb
 │   ├── 04_modelling.ipynb
 │   └── 05_candidate_screening.ipynb
-├── src/                       # Reusable functions and utilities
 ├── results/                   # Model outputs, figures, evaluation metrics
 ├── requirements.txt
 └── .gitignore
